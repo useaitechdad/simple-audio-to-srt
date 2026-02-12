@@ -81,3 +81,8 @@ DEFAULT_MODEL_SIZE = "large-v3"  # Change this to "base" or "small" for speed
 | large | 1550 M | `large-v3` | ~10 GB | 1x |
 
 *Note: The `large-v3` model is multilingual but this script defaults to strict English transcription. Only English-only models (e.g., `tiny.en`, `base.en`) are available for sizes below `large` if you want slightly better English performance with smaller models.*
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
