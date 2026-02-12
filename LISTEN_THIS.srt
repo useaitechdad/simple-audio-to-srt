@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:03,800
+So what you are looking at here is a custom Python automation script.
+
+2
+00:00:04,480 --> 00:00:10,140
+It takes a raw video clip, like the one we just edited, and runs it through a local processing pipeline.
+
+3
+00:00:11,500 --> 00:00:16,100
+To use it, you just drop your media file into the input folder and run the command.
+
+4
+00:00:16,879 --> 00:00:20,240
+It handles the transcription and the translation automatically.
+
+5
+00:00:21,440 --> 00:00:25,260
+But, frankly, we need to be realistic about the results.
+
+6
+00:00:26,260 --> 00:00:29,839
+This script follows the golden rule of data engineering.
+
+7
+00:00:30,379 --> 00:00:32,079
+Garbage in, garbage out.
+
+8
+00:00:32,979 --> 00:00:41,320
+If the audio in your source clip is mumbled, or if the English transcription has typos, the translations will be total nonsense.
+
+9
+00:00:42,560 --> 00:00:44,359
+So verify your output.
+
+10
+00:00:45,280 --> 00:00:50,159
+Check that first pass, because clear English is the only way to get accurate translations.
